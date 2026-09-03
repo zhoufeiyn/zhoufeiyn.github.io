@@ -47,7 +47,7 @@
     <div class="container is-max-desktop">
       <div class="columns is-centered">
         <div class="column has-text-centered">
-          <h1 class="title is-1 publication-title">Dynamic Simulation Systems for Urban Intelligent Distribution Power Network </h1>
+          <h1 class="title is-1 publication-title">Dynamic Simulation Testing Systems for Urban Intelligent Distribution Power Networks</h1>
         </div>
       </div>
     </div>
@@ -57,14 +57,11 @@
 
 
 <div class="container is-max-desktop">
-  <!-- Abstract. -->
   <div class="columns is-centered has-text-centered">
     <div class="column is-four-fifths">
       <div class="content has-text-justified">
         <p>
-          We design an urban intelligent distribution power network dynamic simulation system combining an authentic
-          physical frame with simulated digital network by employing topology recognition and plug-and-play self-registration
-          methods. The entire system can be monitored and maintained automatically by one single diagram from a cloud-based platform.
+          We developed a hybrid digital-physical testbed for next-generation intelligent distribution networks, integrating physical equipment with real-time simulation and cloud-based monitoring. Automated scenario testing supports system-level validation across fault detection, device interaction, and remote control. The platform covers 96 test scenarios and was deployed across 12 provincial power companies.
         </p>
       </div>
     </div>
@@ -73,65 +70,148 @@
     <div class="column is-fullwidth">
     <figure>
     <img class="nav_logo2" src="./static/images/urban_platform.jpg" style="width:45em; margin-top:3px">
-    <figcaption style="font-weight: bold; font-style: normal;">The physical frame of urban intelligent distribution power network</figcaption>
-    </figure>
-    </div>
-    <div class="column is-fullwidth">
-    <figure>
-    <img class="nav_logo2" src="./static/images/master_station.jpg" style="width:45em; margin-top:3px">
-    <figcaption style="font-weight: bold; font-style: normal;">The master station platform of the network with monitoring and maintaining function</figcaption>
+    <figcaption style="font-weight: bold; font-style: normal;">Physical frame of the urban intelligent distribution network testbed</figcaption>
     </figure>
     </div>
   </div>
+  <div class="columns is-centered has-text-centered">
+    <div class="column is-fullwidth">
+    <figure>
+    <img class="nav_logo2" src="./static/images/master_station.jpg" style="width:45em; margin-top:3px">
+    <figcaption style="font-weight: bold; font-style: normal;">Cloud master station for monitoring, topology mapping, and remote maintenance</figcaption>
+    </figure>
+    </div>
+  </div>
+</div>
 
 
 <section class="section">
   <div class="container is-max-desktop">
-    <!-- Abstract. -->
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
-        <h2 class="title is-3">1. Plug and Play Technology</h2>
+        <h2 class="title is-3">1. Hybrid Digital-Physical Platform with Plug-and-Play Topology Recognition</h2>
         <div class="content has-text-justified">
           <p>
-            The plug and play mechanism for smart distribution devices based on the MQTT communication protocol. Process: (1) Installation of
-            downstream smart devices, with the devices sending modulation signals to describe their information to the terminal unit; (2) the 
-            terminal actively registers this device information to the master station; (3) device information automatically goes online(in the
-            master station). 
+            The testbed couples authentic physical equipment with a simulated digital network. Downstream devices are discovered through plug-and-play self-registration, and topology is reconstructed automatically so that the entire system can be monitored from a single cloud diagram.
+          </p>
+          <p>
+            Plug-and-play follows MQTT-based registration: (1) a newly installed device sends a modulation signal describing its identity to the terminal unit; (2) the terminal unit registers the device with the master station; (3) the device comes online on the cloud platform without manual configuration.
           </p>
         </div>
         <div class="columns is-centered has-text-centered">
         <div class="column is-fullwidth">
     <figure>
     <img class="nav_logo2" src="./static/images/PAP.png" style="width:33em; margin-top:3px">
-    <figcaption style="font-weight: bold; font-style: normal;">The scheme of Plug and Play </figcaption>
+    <figcaption style="font-weight: bold; font-style: normal;">Plug-and-play scheme for smart distribution devices</figcaption>
     </figure>
         </div>
+        </div>
+        <div class="content has-text-justified">
+          <p>
+            Topology recognition uses characteristic current signals emitted by downstream devices. The terminal unit identifies these signals and generates topology files; the master station maps the files to device records and draws the physical network on the cloud diagram.
+          </p>
+        </div>
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-fullwidth">
+           <figure>
+        <img class="nav_logo2" src="./static/images/TRT.png" style="width:45em; margin-top:3px">
+        <figcaption style="font-weight: bold; font-style: normal;">Automatic topology recognition and cloud mapping</figcaption>
+        </figure>
+          </div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
+
 <section class="section">
   <div class="container is-max-desktop">
-    <!-- Abstract. -->
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
-        <h2 class="title is-3">2. Topology Recognition Technology</h2>
+        <h2 class="title is-3">2. Automated Test Scenarios</h2>
         <div class="content has-text-justified">
           <p>
-            The underlying devices emit characteristic current signals, which are identified by the smart terminal to generate
-            downstream topology files. The master station completes the topology mapping and associates it with the device information, 
-            accomplishing the automatic drawing of the physical network on the cloud platform topology diagram.
+            On this platform we built a full-scenario automatic testing environment with transient high-power sources and integrated RLC devices. The digital side reproduces the master station, feeders, loads, disturbances, and measuring devices; the physical side injects equivalent short-circuit and grounding faults. Terminal units under test are validated for data acquisition, device interaction, and remote control.
           </p>
-      
-          <div class="columns is-centered has-text-centered">
-            <div class="column is-fullwidth">
-             <figure>
-          <img class="nav_logo2" src="./static/images/TRT.png" style="width:45em; margin-top:3px">
-          <figcaption style="font-weight: bold; font-style: normal;">The scheme of Topology Recognition</figcaption>
+        </div>
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-fullwidth">
+          <figure>
+          <img class="nav_logo2" src="./static/images/hard.png" style="width:35em; margin-top:3px">
+          <figcaption style="font-weight: bold; font-style: normal;">Simulation equipment for power sources, loads, and fault injection</figcaption>
           </figure>
-            </div>
+          </div>
+        </div>
+        <div class="content has-text-justified">
+          <p>
+            Test coverage is driven by typical terminal-unit defects: analog acquisition error, communication exceptions, clock drift, and false fault reports. Corresponding scenario families include analog-input accuracy, short-circuit and grounding fault identification, timing accuracy, power consumption, log-file correctness, and GPS positioning. In total, 96 standardized cases were compiled for system-level validation.
+          </p>
+        </div>
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-fullwidth">
+          <figure>
+          <img class="nav_logo2" src="./static/images/Test_Sce.png" style="width:38em; margin-top:3px">
+          <figcaption style="font-weight: bold; font-style: normal;">Common terminal-unit defects and corresponding test scenarios</figcaption>
+          </figure>
+          </div>
+        </div>
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-fullwidth">
+          <figure>
+          <img class="nav_logo2" src="./static/images/tc1.png" style="width:35em; margin-top:3px">
+          <figcaption style="font-weight: bold; font-style: normal;">Test-case library and experiment on the standardized terminal-unit platform</figcaption>
+          </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">3. Fault Identification Testing Example</h2>
+        <div class="content has-text-justified">
+          <p>
+            Test cases are generated by an in-house compilation system. Through an ask-reply interaction between the simulated master station and the hardware platform, we defined a standardized instruction set with four categories—control, collect, execute, and judge—at a visualized minimum execution scale. Users can compose and extend cases by combining these instructions.
+          </p>
+        </div>
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-fullwidth">
+          <figure>
+          <img class="nav_logo2" src="./static/images/frame.png" style="width:45em; margin-top:3px">
+          <figcaption style="font-weight: bold; font-style: normal;">Standardized compilation framework for automated test cases</figcaption>
+          </figure>
+          </div>
+        </div>
+        <div class="content has-text-justified">
+          <p>
+            The figure below shows a fault-identification case for a terminal unit. The user selects a template from the compilation library, creates a fault-identification project, and configures variables. A typical sequence is: start-up, power-source start, terminal-unit reading, standard-meter reading, reading-error calculation, and alarm-status judgment.
+          </p>
+        </div>
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-fullwidth">
+          <figure>
+          <img class="nav_logo2" src="./static/images/process.png" style="width:45em; margin-top:3px">
+          <figcaption style="font-weight: bold; font-style: normal;">Editing process of a terminal-unit fault-current identification case</figcaption>
+          </figure>
+          </div>
+        </div>
+        <div class="content has-text-justified">
+          <p>
+            After compilation, the case is loaded onto the hybrid testbed. The example below is a main-line fault identification task: the platform injects the fault, the terminal unit reports telemetry, SOE, and recorded waveforms, and the master station automatically judges isolation and recovery against the expected sequence.
+          </p>
+        </div>
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-fullwidth">
+          <figure>
+          <img class="nav_logo2" src="./static/images/Test_case.png" style="width:45em; margin-top:3px">
+          <figcaption style="font-weight: bold; font-style: normal;">Automated execution of a main-line fault identification scenario</figcaption>
+          </figure>
           </div>
         </div>
       </div>

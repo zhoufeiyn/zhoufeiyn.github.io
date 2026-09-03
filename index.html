@@ -64,32 +64,52 @@
 </table>
 
 
-<h2>Biography</h2> 
+<h2>Biography</h2>
 
 <p>
-I am a MSCS student at Northeastern University(2025.1-now). Previously, I was a senior research engineer (2020-2024) in China Electric Power Research Institute(CEPRI).
-</p>
-<p>
-I obtained my bachelor and master degree from Electrical Engineering Department, Xi'an Jiaotong University. 
+I am currently an MSCS student at Northeastern University. I previously interned with Meta's Core Ads Generation team, where my research focused on multimodal media generation, including audio foley and joint audio-video generation.
 </p>
 
-<h2>Projects</h2>
+<p>
+Before that, I spent four years as a Senior Research Engineer at the China Electric Power Research Institute (CEPRI). My research focused on deep learning-based fault diagnosis for distribution networks and vision-based defect detection and localization for power equipment.
+</p>
+
+<p>
+I received both my bachelor's and master's degrees in Electrical Engineering from Xi'an Jiaotong University.
+</p>
+
+<h2>Projects (Published)</h2>
 <div id="pros"></div>
+    <div class="paper" style="clear:left;">
+        <div class="pimg" style="float:left;margin-top:8px;margin-bottom:10px;padding-left:3px;border-bottom:solid 1px #EEE;box-shadow:0 0px 2px">
+            <img src="assets/imgs/wavflow_paper.png" width="200" alt="WavFlow">
+        </div>
+        <div class="ptitle" style="padding:-5px;margin-left:215px;">
+        WavFlow: Audio Generation in Raw Waveform Space
+        </div>
+        <div class="ptitle" style="padding:5px;margin-left:215px;">
+            Developed a high-fidelity audio foley generation model without codec- or VAE-based latent compression, using an MMDiT architecture with waveform patchification, amplitude lifting, and direct x-prediction. Trained from scratch on 5M text-video-audio clips, it achieves competitive performance with latent-space methods.
+        </div>
+        <div class="pvenue" style="padding:5px;margin-left:215px;">
+        <p>
+        [<a href="https://facebookresearch.github.io/WavFlow/" target="_blank" rel="noopener">project page</a>]
+        </p>
+        </div>
+    </div>
 
 	<div class="paper" style="clear:left;">
 	  <div class="pimg" style="float:left;margin-bottom:10px;padding-left:3px;border-bottom:solid 1px #EEE;box-shadow:0 0px 2px">
-		  <img src="assets/imgs/mario.png" width="200" >
+		  <img src="assets/imgs/gamegen.gif" width="200" alt="GameGen demo">
 	  </div>
 	  <div class="ptitle" style="padding:-5px;margin-left:215px;">
-		<li>  Learning to Play: Game Generation Model with Action and Memory  </li>
+		Learning to Play: Real-Time Interactive Game Generation with Diffusion Forcing
 	  </div>
 	  <div class="ptitle" style="padding:5px;margin-left:215px;">
-		Design a generative framework combining a VAE encoder–decoder with a Diffusion Forcing DiT architecture enhanced by recurrent-style hidden states,
-		  achieving temporally and interactively consistent game play video frame generation.
-	  </div>
+        Built and trained a real-time generative game model using Diffusion Forcing in VAE latent space, with recurrent latent-state memory for long-horizon temporal consistency. The model conditions on player actions and propagates latent state across generation steps, enabling interactively consistent Super Mario gameplay at 16 FPS with continuous rollouts exceeding 2 minutes.
+    </div>
 	  <div class="pvenue" style="padding:5px;margin-left:215px;">
 		<p>
-		[<a href="gameGen/index.html" target="_blank" rel="noopener">project page</a>]
+		[<a href="https://github.com/zhoufeiyn/SuperMarioGameGen" target="_blank" rel="noopener">project page</a>]
 		</p>
 	  </div>
 	</div>
@@ -99,15 +119,14 @@ I obtained my bachelor and master degree from Electrical Engineering Department,
 		  <img src="assets/imgs/sql.png" width="200" >
 	  </div>
 	  <div class="ptitle" style="padding:-5px;margin-left:215px;">
-		<li>  Interactive SQL Training and Assessment System based on Large Language Models </li>
+		QueryMinds: LLM-Powered Interactive SQL Learning and Assessment System 
 	  </div>
 	  <div class="ptitle" style="padding:5px;margin-left:215px;">
-		Developed a full-stack web platform for interactive SQL learning using Django and MySQL, enabling real-time data retrieval and AI-generated SQL exercises
-		  through LLM API integration and prompt engineering, and deployed the system on GCP for remote access.
+		Built and deployed a full-stack AI-assisted SQL learning platform using Django and MySQL on Google Cloud (App Engine + Cloud SQL), integrating GPT-4 for adaptive SQL question generation, semantic answer grading, personalized feedback, and instructor analytics.
 	  </div>
 	  <div class="pvenue" style="padding:5px;margin-left:215px;">
 		<p>
-		[<a href="SQLllm/index.html" target="_blank" rel="noopener">project page</a>]
+		[<a href="https://github.com/lindaperez/DB_QueryMinds" target="_blank" rel="noopener">project page</a>]
 		</p>
 	  </div>
 	</div>
@@ -117,13 +136,11 @@ I obtained my bachelor and master degree from Electrical Engineering Department,
           <img src="assets/imgs/master_station.jpg" width="200" >
       </div>
       <div class="ptitle" style="padding:-5px;margin-left:215px;">
-        <li>  Dynamic Simulation Systems for Urban Intelligent Distribution Power Network </li>
+        Dynamic Simulation Testing Systems for Urban Intelligent Distribution Power Networks
       </div>
       <div class="ptitle" style="padding:5px;margin-left:215px;">
-        Constructed a small smart power distribution substation dynamic simulation system，combining an authentic physical frame with simulated
-	      digital network by employing topology recognition and plug-and-play self-registration methods. The entire system can be monitored
-	      and maintained automatically by one single diagram from a cloud-based platform.
-      </div>
+        Developed a hybrid digital-physical testbed for next-generation intelligent distribution networks, integrating physical equipment with real-time simulation and cloud-based monitoring. Built automated scenario testing for system-level validation across fault detection, device interaction, and remote control. The platform supported 96 test scenarios and was deployed across 12 provincial power companies.
+    </div>
       <div class="pvenue" style="padding:5px;margin-left:215px;">
         <p>
         [<a href="master_station/index.html" target="_blank" rel="noopener">project page</a>]
@@ -131,13 +148,13 @@ I obtained my bachelor and master degree from Electrical Engineering Department,
       </div>
     </div>
 
-
+<!-- 
     <div class="paper" style="clear:left;">
         <div class="pimg" style="float:left;margin-bottom:10px;padding-left:3px;border-bottom:solid 1px #EEE;box-shadow:0 0px 2px">
             <img src="assets/imgs/Test_Sce.png" width="200" >
         </div>
         <div class="ptitle" style="padding:-5px;margin-left:215px;">
-         <li> Automatic Detection Technology for Power Distribution Terminal Unit </li>
+         Automatic Detection Technology for Power Distribution Terminal Unit
         </div>
         <div class="ptitle" style="padding:5px;margin-left:215px;">
         Based on transient high-power sources and integrated RLC devices, this platform constructed nearly a hundred standardized testing cases, including test scenarios such as communication failure and data
@@ -152,14 +169,14 @@ I obtained my bachelor and master degree from Electrical Engineering Department,
           [<a href="test_sce/index.html" target="_blank" rel="noopener">project page</a>]
           </p>
         </div>
-      </div>
+      </div> -->
 
-    <div class="paper" style="clear:left;">
+    <!-- <div class="paper" style="clear:left;">
         <div class="pimg" style="float:left;margin-bottom:10px;padding-left:3px;border-bottom:solid 1px #EEE;box-shadow:0 0px 2px">
             <img src="assets/imgs/FA.png" width="200" >
         </div>
         <div class="ptitle" style="padding:-5px;margin-left:215px;">
-            <li>Fast distributed Feeder Automation fault handling strategies in power distribution network
+            Fast distributed Feeder Automation fault handling strategies in power distribution network
         </div>
 	<div class="ptitle" style="padding:5px;margin-left:215px;">
             As a core component of the distribution automation system, feeder automation(FA) plays a crucial role in quickly
@@ -170,17 +187,17 @@ I obtained my bachelor and master degree from Electrical Engineering Department,
           [<a href="fa/index.html" target="_blank" rel="noopener">project page</a>]
           </p>
         </div>
-      </div>
+      </div> -->
 
     <div class="paper" style="clear:left;">
         <div class="pimg" style="float:left;margin-bottom:10px;padding-left:3px;border-bottom:solid 1px #EEE;box-shadow:0 0px 2px">
             <img src="assets/imgs/infrared_img.png" width="200" >
         </div>
         <div class="ptitle" style="padding:-5px;margin-left:215px;">
-            <li>Overheating Defect Identification in Power Transmission Lines based on Deep Learning</li>
+            Vision-Based Overheating Detection and Localization in Power Transmission Lines 
         </div>
 	<div class="ptitle" style="padding:5px;margin-left:215px;">
-           This project proposes a three-stage cascaded DL detection method: cropping component image patch from whole image, segmenting
+           Proposed a three-stage cascaded DL detection method: cropping component image patch from whole image, segmenting
 		component region in component image patch and locating overheating defect in component region, which removes the 
 		interference background step by step and finally realizes the heating diagnosis of insulator and drainage plate 
 		in the transmission line.
@@ -196,12 +213,12 @@ I obtained my bachelor and master degree from Electrical Engineering Department,
         </div>
       </div>
 
-    <div class="paper" style="clear:left;">
+    <!-- <div class="paper" style="clear:left;">
         <div class="pimg" style="float:left;margin-bottom:10px;padding-left:3px;border-bottom:solid 1px #EEE;box-shadow:0 0px 2px">
             <img src="assets/imgs/water_reco.jpg" width="200" >
         </div>
         <div class="ptitle" style="padding:-5px;margin-left:215px;">
-            <li>Lightweight Cooling Tower Water Recovery Device Based on Air Corona Ion Wind</li>
+            Lightweight Cooling Tower Water Recovery Device Based on Air Corona Ion Wind
         </div>
 	<div class="ptitle" style="padding:5px;margin-left:215px;">
            Designed an ultra-light plasma water collection electrode by combining the advantage of air plasma ion wind generation and
@@ -217,8 +234,9 @@ Reduction in 2016 (National level award, top 0.05% of 2839 projects from 300 uni
           [<a href="water_reco/index.html" target="_blank" rel="noopener">project page</a>]
           </p>
         </div>
-      </div>
+      </div> -->
 </br>
+
 
 <p id="publications">
 <h2>Publications
@@ -230,110 +248,163 @@ Reduction in 2016 (National level award, top 0.05% of 2839 projects from 300 uni
 
 <div id="pubs"></div>
 <script id="pubs_selected">
-    <div class="paper" style="clear:left;">
-      <div class="pimg" style="float:left;margin-bottom:10px;padding-left:3px;border-bottom:solid 1px #EEE;box-shadow:0 0px 2px">
-          <img src="assets/imgs/RSI_CB.png" width="200" >
-      </div>
-      <div class="ptitle" style="padding:1px;margin-left:215px;">
-          Risk Status Identification of Active Distribution Station Area Based on Low Voltage Intelligent Circuit Breakers
-      </div>
-      <div class="pauthors" style="padding:1px;margin-left:215px;">
-          <b>Feiyan Zhou</b>, Jie Chen, Hao Zhang, Yan Wu, Shilei Guan, Yongliang Liang
-      </div>
-      <div class="pvenue" style="padding:1px;margin-left:215px;">
-          The 20th International Conference on AC and DC Power Transmission, 2024 (EI) [Accepted]
-      </div>
-    </div>
+        <div class="paper" style="clear:left;">
+            <div class="pimg" style="float:left;margin-bottom:10px;padding-left:3px;border-bottom:solid 1px #EEE;box-shadow:0 0px 2px">
+                <img src="assets/imgs/wavflow_paper.png" width="200">
+            </div>
+            <div class="ptitle" style="padding:1px;margin-left:215px;">
+                WavFlow: Audio Generation in Waveform Space
+            </div>
+            <div class="pauthors" style="padding:1px;margin-left:215px;">
+                <b>Feiyan Zhou</b>, Luyuan Wang, Shoufa Chen, Zhe Wang, Zhiheng Liu, Yuren Cong, Xiaohui Zhang, Fanny Yang, Belinda Zeng
+            </div>
+            <div class="pvenue" style="padding:1px;margin-left:215px;">
+                arXiv:2605.18749, 2026
+                <p>
+                    [<a href="https://arxiv.org/abs/2605.18749" target="_blank" rel="noopener">paper</a>]
+                </p>
+            </div>
+        </div>
 
 
-            
-    <div class="paper" style="clear:left;">
-      <div class="pimg" style="float:left;margin-bottom:10px;padding-left:3px;border-bottom:solid 1px #EEE;box-shadow:0 0px 2px">
-          <img src="assets/imgs/TaA_EMC.png" width="200" >
-      </div>
-      <div class="ptitle" style="padding:1px;margin-left:215px;">
-          Test and Analysis on Electromagnetic Disturbance of Digital Unit of Primary–Secondary Integrated 10kV Circuit Breaker
-      </div>
-      <div class="pauthors" style="padding:1px;margin-left:215px;">
-          <b>Feiyan Zhou</b>, Yan Wu, Lingyun Gu, Chongqing Jiao, Zhanpeng DU, Zhiye Jiang, Jiancheng Huang
-      </div>
-      <div class="pvenue" style="padding:1px;margin-left:215px;">
-          IEEE Access, vol. 11, pp. 140395-140405, 2023 (SCI)
-          <p>
-          [<a href="https://ieeexplore.ieee.org/document/10341224" target="_blank" rel="noopener">paper</a>]
-          </p>
-      </div>
-    </div>
-           
-           
-    <div class="paper" style="clear:left;">
-      <div class="pimg" style="float:left;margin-bottom:10px;padding-left:3px;border-bottom:solid 1px #EEE;box-shadow:0 0px 2px">
-          <img src="assets/imgs/arc_pre.png" width="200" >
-      </div>
-      <div class="ptitle" style="padding:1px;margin-left:215px;">
-          Research on Low Voltage Series Arc Fault Prediction Method Based on Multidimensional Time-Frequency Domain Characteristics
-      </div>
-      <div class="pauthors" style="padding:1px;margin-left:215px;">
-          <b>Feiyan Zhou</b>, Hui Yin, Chen Luo, Haixin Tong, Kun Yu, Zewen Li, Xiangjun Zeng
-      </div>
-      <div class="pvenue" style="padding:1px;margin-left:215px;">
-          Energy Engineering, vol. 120(9), pp. 1979–1990, 2023 (EI)
-          <p>
-          [<a href="https://www.techscience.com/energy/v120n9/53715" target="_blank" rel="noopener">paper</a>]
-          </p>
-      </div>
-    </div>
-            
-           
-    <div class="paper" style="clear:left;">
-      <div class="pimg" style="float:left;margin-bottom:10px;padding-left:3px;border-bottom:solid 1px #EEE;box-shadow:0 0px 2px">
-          <img src="assets/imgs/loop.png" width="200" >
-      </div>
-      <div class="ptitle" style="padding:1px;margin-left:215px;">
-          Loop-to-Loop Magnetic Coupling Through a Circular Aperture in a Planar PEC Screen of Finite Thickness
-      </div>
-      <div class="pauthors" style="padding:1px;margin-left:215px;">
-          <b>Feiyan Zhou</b>, Yan Wu, Zhixin Zhang, Lingyun Gu, Xuefeng Bai, Yan Wu, Chongqing Jiao 
-      </div>
-      <div class="pvenue" style="padding:1px;margin-left:215px;">
-          IEEE Access, vol. 10, pp. 116635-116641,2022, (SCI)
-          <p>
-          [<a href="https://ieeexplore.ieee.org/document/9938967" target="_blank" rel="noopener">paper</a>]
-          </p>
-      </div>
-    </div>
+        <div class="paper" style="clear:left;">
+            <div class="pimg" style="float:left;margin-bottom:10px;padding-left:3px;border-bottom:solid 1px #EEE;box-shadow:0 0px 2px">
+                <img src="assets/imgs/Tua-bench_paper.png" width="200">
+            </div>
+            <div class="ptitle" style="padding:1px;margin-left:215px;">
+                TUA-Bench: A Benchmark for General-Purpose Terminal-Use Agents
+            </div>
+            <div class="pauthors" style="padding:1px;margin-left:215px;">
+                Shoufa Chen, Luyuan Wang, Xuan Yang, Zhiheng Liu, Yuren Cong, Yuanfeng Ji, <b>Feiyan Zhou</b>, Xiaohui Zhang, Fanny Yang, Belinda Zeng
+            </div>
+            <div class="pvenue" style="padding:1px;margin-left:215px;">
+                arXiv:2606.28480, 2026
+                <p>
+                    [<a href="https://arxiv.org/abs/2606.28480" target="_blank" rel="noopener">paper</a>]
+                </p>
+            </div>
+        </div>
 
 
+        <div class="paper" style="clear:left;">
+            <div class="pimg" style="float:left;margin-bottom:10px;padding-left:3px;border-bottom:solid 1px #EEE;box-shadow:0 0px 2px">
+                <img src="assets/imgs/RSI_CB.png" width="200">
+            </div>
+            <div class="ptitle" style="padding:1px;margin-left:215px;">
+                Risk Status Identification of Active Distribution Station Area Based on Low Voltage Intelligent Circuit Breakers
+            </div>
+            <div class="pauthors" style="padding:1px;margin-left:215px;">
+                <b>Feiyan Zhou</b>, Jie Chen, Hao Zhang, Yan Wu, Shilei Guan, Yongliang Liang
+            </div>
+            <div class="pvenue" style="padding:1px;margin-left:215px;">
+                IET Conference Proceedings, vol. 2024, no. 6, pp. 383-390, 2024
+                <p>
+                    [<a href="https://digital-library.theiet.org/doi/abs/10.1049/icp.2024.2308" target="_blank" rel="noopener">paper</a>]
+                </p>
+            </div>
+        </div>
 
-    <div class="paper" style="clear:left;">
-      <div class="pimg" style="float:left;margin-bottom:10px;padding-left:3px;border-bottom:solid 1px #EEE;box-shadow:0 0px 2px">
-          <img src="assets/imgs/FA_platform.jpg" width="200" >
-      </div>
-      <div class="ptitle" style="padding:1px;margin-left:215px;">
-          Research on an Intelligent Distributed Feeder Automation Dynamic Testing System
-      </div>
-      <div class="pauthors" style="padding:1px;margin-left:215px;">
-          <b>Feiyan Zhou</b>, Jie Chen, Shilei Guan, Hui Yin, Lingyun Gu, Zhi Cai
-      </div>
-      <div class="pvenue" style="padding:1px;margin-left:215px;">
-          2022 4th International Conference on Power and Energy Technology (ICPET), Beijing, China, pp. 1199-1203, 2022 (EI)
-          <p>
-          [<a href="https://ieeexplore.ieee.org/document/9918282" target="_blank" rel="noopener">paper</a>]
-          </p>
-      </div>
-    </div>
+
+        <div class="paper" style="clear:left;">
+            <div class="pimg" style="float:left;margin-bottom:10px;padding-left:3px;border-bottom:solid 1px #EEE;box-shadow:0 0px 2px">
+                <img src="assets/imgs/arcfault_paper.png" width="200">
+            </div>
+            <div class="ptitle" style="padding:1px;margin-left:215px;">
+                Research on Low Voltage Series Arc Fault Prediction Method Based on Multidimensional Time-Frequency Domain Characteristics
+            </div>
+            <div class="pauthors" style="padding:1px;margin-left:215px;">
+                <b>Feiyan Zhou</b>, Hui Yin, Chen Luo, Haixin Tong, Kun Yu, Zewen Li, Xiangjun Zeng
+            </div>
+            <div class="pvenue" style="padding:1px;margin-left:215px;">
+                Energy Engineering, vol. 120, no. 9, pp. 1979-1990, 2023
+                <p>
+                    [<a href="https://www.sciencedirect.com/org/science/article/pii/S0199859523001355" target="_blank" rel="noopener">paper</a>]
+                </p>
+            </div>
+        </div>
+
+
+        <div class="paper" style="clear:left;">
+            <div class="pimg" style="float:left;margin-bottom:10px;padding-left:3px;border-bottom:solid 1px #EEE;box-shadow:0 0px 2px">
+                <img src="assets/imgs/3phase_paper.png" width="200">
+            </div>
+            <div class="ptitle" style="padding:1px;margin-left:215px;">
+                Evaluation Index and Evaluation Method of Three-Phase Imbalance Treatment Effect Based on Commutation
+            </div>
+            <div class="pauthors" style="padding:1px;margin-left:215px;">
+                Jie Chen, <b>Feiyan Zhou</b>, Lingyun Gu, Hui Yin, Li Zhang, Chaofei Gao
+            </div>
+            <div class="pvenue" style="padding:1px;margin-left:215px;">
+                IEEE Access, vol. 10, pp. 101913-101921, 2022
+                <p>
+                    [<a href="https://ieeexplore.ieee.org/abstract/document/9900342/" target="_blank" rel="noopener">paper</a>]
+                </p>
+            </div>
+        </div>
+
+
+        <!-- <div class="paper" style="clear:left;">
+            <div class="pimg" style="float:left;margin-bottom:10px;padding-left:3px;border-bottom:solid 1px #EEE;box-shadow:0 0px 2px">
+                <img src="assets/imgs/FA_platform.jpg" width="200">
+            </div>
+            <div class="ptitle" style="padding:1px;margin-left:215px;">
+                Research on an Intelligent Distributed Feeder Automation Dynamic Testing System
+            </div>
+            <div class="pauthors" style="padding:1px;margin-left:215px;">
+                <b>Feiyan Zhou</b>, Jie Chen, Shilei Guan, Hui Yin, Lingyun Gu, Zhi Cai
+            </div>
+            <div class="pvenue" style="padding:1px;margin-left:215px;">
+                2022 4th International Conference on Power and Energy Technology (ICPET), pp. 1199-1203, 2022
+                <p>
+                    [<a href="https://ieeexplore.ieee.org/abstract/document/9918282/" target="_blank" rel="noopener">paper</a>]
+                </p>
+            </div>
+        </div> -->
 
 
 
 </script>
 
 <script id="pubs_by_topic">
+<h3>2026:</h3>
+<ul>
+    <li>
+        WavFlow: Audio Generation in Waveform Space</br>
+        <b>Feiyan Zhou</b>, Luyuan Wang, Shoufa Chen, Zhe Wang, Zhiheng Liu, Yuren Cong, Xiaohui Zhang, Fanny Yang, Belinda Zeng</br>
+        arXiv:2605.18749, 2026</br>
+        [<a href="https://arxiv.org/abs/2605.18749">link</a>]
+        <p></p>
+    </li>
+    <li>
+        TUA-Bench: A Benchmark for General-Purpose Terminal-Use Agents</br>
+        Shoufa Chen, Luyuan Wang, Xuan Yang, Zhiheng Liu, Yuren Cong, Yuanfeng Ji, <b>Feiyan Zhou</b>, Xiaohui Zhang, Fanny Yang, Belinda Zeng</br>
+        arXiv:2606.28480, 2026</br>
+        [<a href="https://arxiv.org/abs/2606.28480">link</a>]
+        <p></p>
+    </li>
+</ul>
+
 <h3>2024:</h3>
 <ul>
     <li>
         Risk Status Identification of Active Distribution Station Area Based on Low Voltage Intelligent Circuit Breakers</br>
         <b>Feiyan Zhou</b>, Jie Chen, Hao Zhang, Yan Wu, Shilei Guan, Yongliang Liang</br>
-        The 20th International Conference on AC and DC Power Transmission, 2024 (EI) (Accepted)</br>
+        The 20th International Conference on AC and DC Power Transmission, 2024 (EI)</br>
+        [<a href="https://digital-library.theiet.org/doi/abs/10.1049/icp.2024.2308">link</a>]
+        <p></p>
+    </li>
+    <li>
+        The Effect of Temperature on the Accuracy of Primary and Secondary Fusion Switch Equipment</br>
+        Yan Wu, Shilei Guan, Changkai Shi, Hui Yin, Ge Zheng, Lingyun Gu, <b>Feiyan Zhou</b></br>
+        2024 8th International Conference on Electrical, Mechanical and Computer Engineering (ICEMCE), pp. 1116-1122, 2024</br>
+        [<a href="https://ieeexplore.ieee.org/abstract/document/10862260/">link</a>]
+        <p></p>
+    </li>
+    <li>
+        Protection Design Technology of Measurement and Acquisition Unit of Primary and Secondary Fusion Distribution Switch</br>
+        Shilei Guan, Ge Zheng, Changkai Shi, Meng Yuan, Hui Yin, <b>Feiyan Zhou</b></br>
+        2024 8th International Conference on Electrical, Mechanical and Computer Engineering (ICEMCE), pp. 1479-1485, 2024</br>
+        [<a href="https://ieeexplore.ieee.org/abstract/document/10861996/">link</a>]
         <p></p>
     </li>
 </ul>
@@ -354,7 +425,21 @@ Reduction in 2016 (National level award, top 0.05% of 2839 projects from 300 uni
         Energy Engineering, vol. 120(9), pp. 1979–1990, 2023 (EI) </br>
         [<a href="https://www.techscience.com/energy/v120n9/53715">link</a>]
         <p></p>
-    </li>					
+    </li>
+    <li>
+        Optimized Deep Learning Based Single-Phase Broken Fault Type Identification for Active Distribution Networks</br>
+        Yan Wu, Xiaoli Meng, Shilei Guan, Xiaohui Song, Lingyun Gu, <b>Feiyan Zhou</b>, Jinjie Liu</br>
+        Energy Reports, vol. 9, pp. 119-126, 2023</br>
+        [<a href="https://www.sciencedirect.com/science/article/pii/S2352484723006376">link</a>]
+        <p></p>
+    </li>
+    <li>
+        Low-Frequency Magnetic Shielding of Double-Layer Conducting Plates with Periodic Apertures: Experimental Observation of Great Improvement of Shielding Effectiveness by Slightly Separating the Two Plates</br>
+        <b>Feiyan Zhou</b>, Yan Wu, Lingyun Gu, Xuefeng Bai, Yang Wang, Dingyu Qin, Chongqing Jiao</br>
+        Progress in Electromagnetics Research M, vol. 117, pp. 47-57, 2023</br>
+        [<a href="https://doi.org/10.2528/PIERM23022604">link</a>]
+        <p></p>
+    </li>
 </ul>
 							       
 <h3>2022:</h3>
@@ -388,6 +473,41 @@ Reduction in 2016 (National level award, top 0.05% of 2839 projects from 300 uni
         Jie Chen, <b>Feiyan Zhou</b>,, Jichuan Zhang, Weidong Hu, Jianjie Chen, Zhi Cai</br>
         2022 4th International Conference on Power and Energy Technology (ICPET), Beijing, China, pp. 387-394, 2022 (EI)</br>
         [<a href="https://ieeexplore.ieee.org/document/9918494">link</a>]
+        <p></p>
+    </li>
+    <li>
+        The Vibration Response of Transformer Windings under Harmonic Excitations and Its Applications</br>
+        Qian Xin, Hui Yin, <b>Feiyan Zhou</b>, Shizhe Wang, Kaixing Hong, Suan Xu</br>
+        Journal of Vibroengineering, vol. 24(2), pp. 203-220, 2022</br>
+        [<a href="https://www.extrica.com/article/22162">link</a>]
+        <p></p>
+    </li>
+    <li>
+        Research Progress of New Multi-functional Transformer</br>
+        Yu Dong, <b>Feiyan Zhou</b>, Yifan Wang, Lingyun Gu, Shingzhe Wang, Yan Wu</br>
+        Frontier Academic Forum of Electrical Engineering, pp. 1187-1194, 2022</br>
+        [<a href="https://link.springer.com/chapter/10.1007/978-981-99-3408-9_106">link</a>]
+        <p></p>
+    </li>
+    <li>
+        Analysis of Harmonic Characteristics of Magnetic Controllable Transformer</br>
+        Lingyun Gu, <b>Feiyan Zhou</b>, Wenchao Dong, Wenpeng Gao, Yu Dong, Yan Wu</br>
+        International Joint Conference on Energy, Electrical and Power Engineering, pp. 305-312, 2022</br>
+        [<a href="https://link.springer.com/chapter/10.1007/978-981-99-4334-0_38">link</a>]
+        <p></p>
+    </li>
+    <li>
+        Transient Voltage Induced into a Loop during 75kV Lightning Impulse Test of a 12kV Primary and Secondary Integrated Switch</br>
+        <b>Feiyan Zhou</b>, Yan Wu, Lingyun Gu, Zhixin Bai, Rongtian Du, Chongqing Jiao</br>
+        7th International Symposium on Advances in Electrical, Electronics, and Computer Engineering, Proc. SPIE 12294, pp. 296-301, 2022</br>
+        [<a href="https://doi.org/10.1117/12.2640481">link</a>]
+        <p></p>
+    </li>
+    <li>
+        Simulation Research on Large Capacity Power Supply Technology Suitable for Distribution Transformer Short-Circuit Withstand Capability Test</br>
+        LingYun Gu, Yan Wu, Hui Yin, Jie Chen, <b>Feiyan Zhou</b>, XueFeng Bai, ZhiXin Bai</br>
+        Journal of Physics: Conference Series, vol. 2409, no. 1, 012018, 2022</br>
+        [<a href="https://iopscience.iop.org/article/10.1088/1742-6596/2409/1/012018/meta">link</a>]
         <p></p>
     </li>
 							    						  							       
@@ -494,4 +614,3 @@ Reduction in 2016 (National level award, top 0.05% of 2839 projects from 300 uni
 </body>
 
 </html>
-
